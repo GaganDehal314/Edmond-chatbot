@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+*.docx
+build_docx.py
+EDMOnd_Project_Overview.docx
+.DS_Store

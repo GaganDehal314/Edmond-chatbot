@@ -1,0 +1,326 @@
+{
+  "programs": {
+    "computer science": {
+      "program_name": "Computer Science (MS)",
+      "duration": "2 years",
+      "tuition": "$45,000/year",
+      "prerequisites": [
+        "Bachelor's degree in CS or a related field",
+        "GRE optional",
+        "TOEFL 90+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $75 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit TOEFL score (international) and GRE (optional)",
+        "Submit two letters of recommendation",
+        "Submit statement of purpose",
+        "Application review by admissions committee",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-01-15",
+        "document_submission_deadline": "2026-02-01",
+        "decision_notification_date": "2026-03-30"
+      }
+    },
+    "data science": {
+      "program_name": "Data Science (MS)",
+      "duration": "1.5 years",
+      "tuition": "$48,000/year",
+      "prerequisites": [
+        "Bachelor's degree in a quantitative field",
+        "Coursework in statistics and programming (Python or R)",
+        "TOEFL 95+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $75 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit TOEFL score (international)",
+        "Submit two letters of recommendation",
+        "Submit statement of purpose",
+        "Submit coding/quantitative sample (optional but recommended)",
+        "Application review by admissions committee",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-02-01",
+        "document_submission_deadline": "2026-02-15",
+        "decision_notification_date": "2026-04-10"
+      }
+    },
+    "business administration": {
+      "program_name": "Master of Business Administration (MBA)",
+      "duration": "2 years",
+      "tuition": "$60,000/year",
+      "prerequisites": [
+        "Bachelor's degree (any discipline)",
+        "GMAT or GRE score",
+        "Minimum 2 years of work experience",
+        "TOEFL 100+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $100 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit GMAT or GRE score",
+        "Submit TOEFL score (international)",
+        "Submit current resume",
+        "Submit two professional letters of recommendation",
+        "Submit two essays (career goals + leadership)",
+        "Admissions interview (by invitation)",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-01-20",
+        "document_submission_deadline": "2026-02-10",
+        "decision_notification_date": "2026-04-01"
+      }
+    },
+    "mechanical engineering": {
+      "program_name": "Mechanical Engineering (MS)",
+      "duration": "2 years",
+      "tuition": "$42,000/year",
+      "prerequisites": [
+        "Bachelor's degree in Mechanical Engineering or related field",
+        "Coursework in thermodynamics, dynamics, and materials",
+        "TOEFL 90+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $75 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit TOEFL score (international) and GRE (optional)",
+        "Submit two letters of recommendation",
+        "Submit statement of purpose",
+        "Submit research/project portfolio (optional)",
+        "Application review by admissions committee",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-01-25",
+        "document_submission_deadline": "2026-02-10",
+        "decision_notification_date": "2026-04-05"
+      }
+    },
+    "psychology": {
+      "program_name": "Psychology (MA)",
+      "duration": "2 years",
+      "tuition": "$38,000/year",
+      "prerequisites": [
+        "Bachelor's degree in Psychology or related field",
+        "Coursework in research methods and statistics",
+        "TOEFL 95+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $65 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit TOEFL score (international)",
+        "Submit three letters of recommendation",
+        "Submit statement of purpose",
+        "Submit academic writing sample",
+        "Application review by admissions committee",
+        "Faculty interview (by invitation)",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-01-10",
+        "document_submission_deadline": "2026-01-25",
+        "decision_notification_date": "2026-03-20"
+      }
+    },
+    "public health": {
+      "program_name": "Master of Public Health (MPH)",
+      "duration": "2 years",
+      "tuition": "$40,000/year",
+      "prerequisites": [
+        "Bachelor's degree in any discipline",
+        "Coursework or experience in health, biology, or social sciences",
+        "TOEFL 90+ for international applicants"
+      ],
+      "application_steps": [
+        "Create applicant account on the admissions portal",
+        "Submit online application form",
+        "Pay $70 application fee",
+        "Upload official undergraduate transcripts",
+        "Submit TOEFL score (international)",
+        "Submit two letters of recommendation",
+        "Submit statement of purpose",
+        "Submit current resume with health/volunteer experience",
+        "Application review by admissions committee",
+        "Receive decision",
+        "Confirm enrollment and pay deposit"
+      ],
+      "deadlines": {
+        "application_deadline": "2026-02-15",
+        "document_submission_deadline": "2026-03-01",
+        "decision_notification_date": "2026-04-20"
+      }
+    }
+  },
+  "applicants": {
+    "APP-1042": {
+      "applicant_name": "Jordan Lee",
+      "program_applied": "Computer Science (MS)",
+      "status": "Documents Pending",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form",
+          "Pay $75 application fee",
+          "Submit statement of purpose"
+        ],
+        "pending": [
+          "Upload official undergraduate transcripts",
+          "Submit TOEFL score (international) and GRE (optional)",
+          "Submit two letters of recommendation",
+          "Application review by admissions committee",
+          "Receive decision",
+          "Confirm enrollment and pay deposit"
+        ]
+      },
+      "missing_documents": [
+        "Official undergraduate transcripts",
+        "TOEFL score report",
+        "Second letter of recommendation"
+      ]
+    },
+    "APP-1043": {
+      "applicant_name": "Priya Shah",
+      "program_applied": "Data Science (MS)",
+      "status": "Under Review",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form",
+          "Pay $75 application fee",
+          "Upload official undergraduate transcripts",
+          "Submit TOEFL score (international)",
+          "Submit two letters of recommendation",
+          "Submit statement of purpose",
+          "Submit coding/quantitative sample (optional but recommended)"
+        ],
+        "pending": [
+          "Application review by admissions committee",
+          "Receive decision",
+          "Confirm enrollment and pay deposit"
+        ]
+      },
+      "missing_documents": []
+    },
+    "APP-1044": {
+      "applicant_name": "Marcus Chen",
+      "program_applied": "Master of Business Administration (MBA)",
+      "status": "Accepted",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form",
+          "Pay $100 application fee",
+          "Upload official undergraduate transcripts",
+          "Submit GMAT or GRE score",
+          "Submit TOEFL score (international)",
+          "Submit current resume",
+          "Submit two professional letters of recommendation",
+          "Submit two essays (career goals + leadership)",
+          "Admissions interview (by invitation)",
+          "Receive decision"
+        ],
+        "pending": [
+          "Confirm enrollment and pay deposit"
+        ]
+      },
+      "missing_documents": []
+    },
+    "APP-1045": {
+      "applicant_name": "Aisha Khan",
+      "program_applied": "Mechanical Engineering (MS)",
+      "status": "Application Started",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form"
+        ],
+        "pending": [
+          "Pay $75 application fee",
+          "Upload official undergraduate transcripts",
+          "Submit TOEFL score (international) and GRE (optional)",
+          "Submit two letters of recommendation",
+          "Submit statement of purpose",
+          "Submit research/project portfolio (optional)",
+          "Application review by admissions committee",
+          "Receive decision",
+          "Confirm enrollment and pay deposit"
+        ]
+      },
+      "missing_documents": [
+        "Application fee payment",
+        "Official undergraduate transcripts",
+        "TOEFL score report",
+        "Two letters of recommendation",
+        "Statement of purpose"
+      ]
+    },
+    "APP-1046": {
+      "applicant_name": "Diego Martinez",
+      "program_applied": "Psychology (MA)",
+      "status": "Interview Scheduled",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form",
+          "Pay $65 application fee",
+          "Upload official undergraduate transcripts",
+          "Submit TOEFL score (international)",
+          "Submit three letters of recommendation",
+          "Submit statement of purpose",
+          "Submit academic writing sample",
+          "Application review by admissions committee"
+        ],
+        "pending": [
+          "Faculty interview (by invitation) — scheduled for 2026-02-18",
+          "Receive decision",
+          "Confirm enrollment and pay deposit"
+        ]
+      },
+      "missing_documents": []
+    },
+    "APP-1047": {
+      "applicant_name": "Sofia Rossi",
+      "program_applied": "Master of Public Health (MPH)",
+      "status": "Waitlisted",
+      "next_step": {
+        "completed": [
+          "Create applicant account on the admissions portal",
+          "Submit online application form",
+          "Pay $70 application fee",
+          "Upload official undergraduate transcripts",
+          "Submit TOEFL score (international)",
+          "Submit two letters of recommendation",
+          "Submit statement of purpose",
+          "Submit current resume with health/volunteer experience",
+          "Application review by admissions committee",
+          "Receive decision"
+        ],
+        "pending": [
+          "Await waitlist movement (final waitlist decisions by 2026-05-15)",
+          "Confirm enrollment and pay deposit (if admitted)"
+        ]
+      },
+      "missing_documents": []
+    }
+  }
+}
